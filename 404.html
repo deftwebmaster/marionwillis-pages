@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | Marion &amp; Willis</title>
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#10100f">
+
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&amp;display=swap">
+
+<style>
+:root {
+  --ink: #10100f;
+  --paper: #f1ebdd;
+  --stone: #b2aa9b;
+  --brass: #c2a46d;
+  --rule: #3c372e;
+
+  --display: "Playfair Display", Georgia, "Times New Roman", serif;
+  --text: Charter, "Bitstream Charter", "Sitka Text", "Iowan Old Style", Cambria, Georgia, serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+
+  --shell: 70rem;
+  --pad: clamp(1.25rem, 4vw, 3rem);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--text);
+  font-size: clamp(1.0625rem, 0.98rem + 0.35vw, 1.25rem);
+  line-height: 1.65;
+  font-kerning: normal;
+  text-rendering: optimizeLegibility;
+}
+
+::selection { background: var(--brass); color: var(--ink); }
+
+h1, p { margin: 0; }
+
+a {
+  color: inherit;
+  text-decoration-line: underline;
+  text-decoration-color: var(--brass);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+}
+a:hover { text-decoration-thickness: 2px; }
+
+:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 4px;
+  border-radius: 1px;
+}
+
+.shell {
+  width: 100%;
+  max-width: calc(var(--shell) + 2 * var(--pad));
+  margin-inline: auto;
+  padding-inline: var(--pad);
+}
+
+.label {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  line-height: 1.4;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brass);
+}
+
+.masthead {
+  padding-block: 1.5rem 1.25rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 1.125rem;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+}
+
+.mark {
+  width: 1.75rem;
+  height: 1.75rem;
+  flex: none;
+  color: var(--brass);
+}
+
+.amp { font-style: italic; color: var(--brass); }
+
+main {
+  flex: 1;
+  padding-block: clamp(3.5rem, 10vw, 8rem);
+}
+
+main .label { margin-bottom: clamp(1.25rem, 2.5vw, 2rem); }
+
+h1 {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: clamp(2.75rem, 1.5rem + 5.4vw, 6.25rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  max-width: 12ch;
+  text-wrap: balance;
+}
+
+.offset-rule {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  height: 0.75rem;
+  max-width: 36rem;
+  margin-block: clamp(2rem, 4vw, 3rem);
+}
+.offset-rule span { display: block; height: 1px; background: var(--rule); }
+.offset-rule span:nth-child(1) { flex: 0 0 52%; }
+.offset-rule span:nth-child(2) { flex: 0 0 9%; background: var(--brass); transform: translateY(0.5rem); }
+.offset-rule span:nth-child(3) { flex: 1 1 auto; }
+
+.note {
+  max-width: 36rem;
+  font-size: clamp(1.1875rem, 1.05rem + 0.6vw, 1.5rem);
+  line-height: 1.5;
+}
+
+.home {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 2.75rem;
+  margin-top: 1.25rem;
+  font-family: var(--mono);
+  font-size: 0.875rem;
+  letter-spacing: 0.04em;
+}
+.home .arrow { color: var(--brass); }
+
+.site-footer {
+  padding-block: 1.5rem 2rem;
+  border-top: 1px solid var(--rule);
+}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="shell">
+    <a class="wordmark" href="/">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="miter" stroke-linecap="square">
+          <path d="M6 13.5V4l10 7 10-7v9.5"/>
+          <path d="M6 18.5V28l10-7 10 7v-9.5"/>
+        </g>
+        <path d="M3 16h26" stroke="currentColor" stroke-width="1"/>
+      </svg>
+      <span>Marion <span class="amp">&amp;</span> Willis</span>
+    </a>
+  </div>
+</header>
+
+<main class="shell">
+  <p class="label">Error 404 / Page not found</p>
+  <h1>This page isn’t here.</h1>
+  <div class="offset-rule" aria-hidden="true"><span></span><span></span><span></span></div>
+  <p class="note">The link may be mistyped, or the page may never have existed. One missing page doesn’t take the rest down with it.</p>
+  <a class="home" href="/">Read the field note <span class="arrow" aria-hidden="true">→</span></a>
+</main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <p class="label">Field Note 01</p>
+  </div>
+</footer>
+</body>
+</html>

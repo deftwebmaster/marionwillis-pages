@@ -10,6 +10,7 @@ external request is Playfair Display from Google Fonts; without it the headings 
 | Path | What it is |
 |---|---|
 | `index.html` | The homepage: markup, copy and all styles |
+| `404.html` | Not-found page (Cloudflare Pages serves it with a 404 status) |
 | `favicon.svg`, `favicon.ico`, `apple-touch-icon.png` | MW mark icons |
 | `og-image.png` | 1200×630 social preview image |
 | `_headers` | Cloudflare Pages headers |
